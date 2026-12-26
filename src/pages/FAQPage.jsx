@@ -17,7 +17,7 @@ export const faqData = [
   {
     question: "When and where will CELLGENE-2027 take place?",
     answer:
-      "CELLGENE-2027 will be held on Mar 22-23 | 2027, in Singapore.",
+      "CELLGENE-2027 will be held on March 22–23, 2027, in Singapore, Singapore",
   },
   {
     question: "What are the key highlights of CELLGENE-2027?",
